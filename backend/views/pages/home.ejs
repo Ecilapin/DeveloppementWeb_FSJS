@@ -1,0 +1,20 @@
+<h1>
+    Bonjour
+    <% if ( user.name !== '') { %>
+        <% if (typeof user.sexe == '') { %>
+            <%= user.name %>
+        <% } else if (user.sexe == 'Femme'){%>
+            Mme <%= user.name %>
+        <% } else if (user.sexe == 'Homme'){%>
+            Mr <%= user.name %>
+        <% } %>
+    <% } else { %> 
+        <% if (typeof user.sexe == '') { %>
+            bel(le) inconnu(e)
+        <% } else if (user.sexe == 'Femme'){%>
+            belle inconnue
+        <% } else if (user.sexe == 'Homme'){%>
+            bel inconnu
+        <% }%>
+    <% }%>
+</h1>
